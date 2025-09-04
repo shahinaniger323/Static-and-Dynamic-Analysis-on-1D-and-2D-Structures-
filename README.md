@@ -1,0 +1,1 @@
+# Static-and-Dynamic-Analysis-on-1D-and-2D-Structures-
